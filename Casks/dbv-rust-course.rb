@@ -1,7 +1,7 @@
 # Generado por scripts/publicar/cask.mjs. No lo edites a mano: vuelve a generarlo en cada versión.
 cask "dbv-rust-course" do
-  version "0.1.1"
-  sha256 "19eaf24ce1a017a21d84d2617680fcb612dc9f7c3c962b40dce2c64860584406"
+  version "0.1.2"
+  sha256 "e42fd8d9ff6f106391db062b2dabee4c349cd4d8cef79f94c500f7d2af7b0404"
 
   url "https://github.com/davidbuenov/dbv-rust-course/releases/download/v#{version}/DBV.Rust.desde.Cero_#{version}_universal.dmg"
   name "DBV Rust desde Cero"
